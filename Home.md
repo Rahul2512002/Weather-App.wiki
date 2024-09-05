@@ -74,7 +74,7 @@ Contributions to the Weather App are welcome! Whether you're fixing bugs, adding
 3. Create a new branch for your feature or bug fix.
 4. Make your changes and commit them with a clear message.
 5. Push to your branch and submit a pull request.
-# Code Guidelines
+## Code Guidelines
 * Follow standard HTML, CSS, and JavaScript best practices.
 * Ensure your code is well-commented and easy to understand.
 * Test your changes thoroughly before submitting a pull request.
